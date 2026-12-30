@@ -58,11 +58,20 @@ from that data.
 
 If you use this repository, please cite our paper:
 
-```
-TODO: Add citation for
-"Liquidity Takers versus Providers: How Cross-Asset Interactions Shape
-Market-Making Profitability" (Bekhzodbek Najmiddinov, Hyun Jin Jang)
-once it is published / available as a preprint.
+Najmiddinov, B., & Jang, H. J. (2026). Liquidity takers versus providers: how cross-asset interactions shape market-making profitability. *Quantitative Finance*, 26(12), 1915–1941. [https://doi.org/10.1080/14697688.2026.2745595](https://doi.org/10.1080/14697688.2026.2745595)
+
+```bibtex
+@article{NajmiddinovJang2026Liquidity,
+  author  = {Najmiddinov, Bekhzodbek and Jang, Hyun Jin},
+  title   = {Liquidity takers versus providers: how cross-asset interactions shape market-making profitability},
+  journal = {Quantitative Finance},
+  year    = {2026},
+  volume  = {26},
+  number  = {12},
+  pages   = {1915--1941},
+  doi     = {10.1080/14697688.2026.2745595},
+  url     = {https://doi.org/10.1080/14697688.2026.2745595}
+}
 ```
 
 As this work extends the original `mbt_gym` framework, please also cite the
